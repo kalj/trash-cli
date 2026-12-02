@@ -13,7 +13,7 @@ class TestOnDefault:
 
         assert not self.ismount.is_mount('/any/other')
 
-class WhenOneFakeVolumeIsDefined:
+class TestWhenOneFakeVolumeIsDefined:
     def setup_method(self):
         self.ismount = FakeIsMount(['/fake-vol'])
 
